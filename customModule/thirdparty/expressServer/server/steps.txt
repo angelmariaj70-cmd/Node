@@ -1,0 +1,15 @@
+BACKEND CREATION USING EXPRESS
+1.create a foder as server 
+2.creaate a package.json npm init -y
+install express npm i exprss
+4.entry point file CREATION-create index.js file 
+5.import express in index.js file -const express=require('express)
+6.create an express app using express method itself 
+7.create routing 
+server.listen(3000,()=>{
+  consoe.log('server is running on the port 3000)
+})
+finnaly run it using nodemon 
+8.connection establish with mongodb(mongoose)
+9.create config foder and d.,jsfile
+10.monog 
